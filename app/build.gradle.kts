@@ -1,9 +1,13 @@
 plugins {
     alias(libs.plugins.android.application)
+//    alias(libs.plugins.kotlin.android)
+//    id("org.jetbrains.kotlin.kapt")
+//    alias(libs.plugins.hilt)
 }
 
 android {
     namespace = "com.example.myapplication"
+
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -35,7 +39,9 @@ android {
         viewBinding = true
     }
 }
-
+//kapt {
+//    correctErrorTypes = true
+//}
 
 dependencies {
     implementation(libs.androidx.activity.ktx)
@@ -46,7 +52,8 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
-    implementation("com.google.dagger:hilt-android:2.57.1")
+//    implementation("com.google.dagger:hilt-android:2.57.1")
+//    kapt("com.google.dagger:hilt-compiler:2.57.1")
     implementation(libs.retrofit)
     implementation(libs.retrofit.gson)
     implementation(libs.okhttp.logging)

@@ -13,7 +13,8 @@ import java.util.concurrent.TimeUnit
 
 object RetrofitModule {
 
-    private const val BASE_URL = "https://api.github.com/"
+//    https://pokeapi.co/api/v2/pokemon?limit=5&offset=0
+    private const val BASE_URL = "https://pokeapi.co/api/v2/"
 
     private val gson: Gson by lazy {
         GsonBuilder().create()

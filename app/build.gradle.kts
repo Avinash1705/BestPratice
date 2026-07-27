@@ -52,7 +52,7 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
-//    implementation("com.google.dagger:hilt-android:2.57.1")
+    implementation("com.google.dagger:hilt-android:2.57.1")
 //    kapt("com.google.dagger:hilt-compiler:2.57.1")
     implementation(libs.retrofit)
     implementation(libs.retrofit.gson)
@@ -64,4 +64,12 @@ dependencies {
     implementation(libs.swiperefresh)
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.2")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.9.2")
+    //glide
+    implementation("com.github.bumptech.glide:glide:4.16.0")
+//    kapt("com.github.bumptech.glide:compiler:4.16.0")
+
+    //paggination
+    implementation("androidx.paging:paging-runtime-ktx:3.3.6")
+
+    implementation("androidx.room:room-paging:2.7.2") // Optional, if using Room
 }

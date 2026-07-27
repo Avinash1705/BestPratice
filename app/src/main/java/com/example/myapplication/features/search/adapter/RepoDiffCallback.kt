@@ -1,19 +1,19 @@
 package com.example.myapplication.features.search.adapter
 
 import androidx.recyclerview.widget.DiffUtil
-import com.example.myapplication.features.search.model.Repo
+import com.example.myapplication.features.search.model.Result
 
-class RepoDiffCallback : DiffUtil.ItemCallback<Repo>() {
+class RepoDiffCallback : DiffUtil.ItemCallback<Result>() {
     override fun areItemsTheSame(
-        oldItem: Repo,
-        newItem: Repo
+        oldItem: Result,
+        newItem: Result
     ): Boolean {
-        return oldItem.id == newItem.id
+        return oldItem.name == newItem.name
     }
 
     override fun areContentsTheSame(
-        oldItem: Repo,
-        newItem: Repo
+        oldItem: Result,
+        newItem: Result
     ): Boolean {
         return oldItem == newItem
     }
